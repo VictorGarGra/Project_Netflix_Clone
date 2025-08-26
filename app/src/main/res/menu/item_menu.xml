@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home"
+        android:title="@string/menu_inicio"
+        android:icon="@drawable/ic_baseline_home_24"/>
+
+    <item android:id="@+id/nav_nuevopopular"
+        android:title="@string/menu_nuevo_popular"
+        android:icon="@drawable/ic_baseline_window_24"/>
+
+    <item android:id="@+id/nav_descargas"
+        android:title="@string/menu_descargas"
+        android:icon="@drawable/ic_baseline_cloud_download_24"/>
+
+    <item android:id="@+id/nav_perfil"
+        android:title="@string/menu_perfil"
+        android:icon="@drawable/ic_baseline_face_6_24"/>
+
+</menu>

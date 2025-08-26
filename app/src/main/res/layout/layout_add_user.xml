@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="5dp"
+    android:orientation="vertical">
+
+    <RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="10dp">
+
+        <LinearLayout
+            android:id="@+id/q"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:layout_marginTop="15dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="20dp"
+            android:layout_toStartOf="@+id/imageNewUser">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:text="@string/agregar_usuario"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/white"
+                android:text="@string/complete_all"/>
+
+        </LinearLayout>
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/imageNewUser"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@color/colorDeCarga"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="10dp"
+            android:layout_alignParentEnd="true"/>
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="25dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/white"
+                android:text="Nombre Completo"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="15dp"/>
+
+            <EditText
+                android:id="@+id/edt_register_fullname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:inputType="textMultiLine"
+                android:focusable="true"
+                android:background="@drawable/background_transparent_gray"
+                android:hint="Ingrese..."
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/black"
+                android:textColorHint="@color/colorDeCarga"
+                android:textSize="15sp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="7dp"
+                android:layout_marginEnd="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/white"
+                android:text="@string/txt_correo"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="15dp"/>
+
+            <EditText
+                android:id="@+id/edt_register_correo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:inputType="text"
+                android:focusable="true"
+                android:background="@drawable/background_transparent_gray"
+                android:hint="Ingrese..."
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/black"
+                android:textColorHint="@color/colorDeCarga"
+                android:textSize="15sp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="7dp"
+                android:layout_marginEnd="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:textSize="15sp"
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/white"
+                android:text="@string/txt_password"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="15dp"/>
+
+            <EditText
+                android:id="@+id/edt_register_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:inputType="textMultiLine"
+                android:focusable="true"
+                android:background="@drawable/background_transparent_gray"
+                android:hint="Ingrese..."
+                android:fontFamily="@font/raleway"
+                android:textColor="@color/black"
+                android:textColorHint="@color/colorDeCarga"
+                android:textSize="15sp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="7dp"
+                android:layout_marginEnd="20dp"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

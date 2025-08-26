@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Netflix_Clone</string>
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_nuevo_popular">Nuevo y popular</string>
+    <string name="menu_descargas">Descargas</string>
+    <string name="menu_perfil">Perfil</string>
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="text_reproducir">Reproducir</string>
+    <string name="text_compartir">compartir</string>
+    <string name="text_informacaion">informacaion</string>
+    <string name="title_tendencias">Tendencias</string>
+    <string name="title_animes">Animes</string>
+    <string name="title_Variados">variados</string>
+    <string name="title_accion">Accion y Aventura</string>
+    <string name="title_comedia">Comedia</string>
+    <string name="title_top10">Las 9 peliculas mas populares</string>
+    <string name="txt_ver">Ver</string>
+    <string name="txt_descargar">Descargar</string>
+    <string name="txt_enlace_caido">Enlace caido</string>
+    <string name="text_peliculas">Peliculas</string>
+    <string name="text_series">Series</string>
+    <string name="text_proximas_peliculas">Proximas Peliculas</string>
+    <string name="search_pelicula">Buscar Pelicula...</string>
+    <string name="all_categories">Todas las categorias</string>
+    <string name="text_temporadas">TEMPORADAS</string>
+    <string name="txt_correo">Correo electronico</string>
+    <string name="txt_password">Contraseña</string>
+    <string name="txt_login">Iniciar sesion</string>
+    <string name="first_time">¿Primera Vez en Netflix?</string>
+    <string name="suscribete">Suscribete ahora.</string>
+    <string name="agregar_usuario">Agregar Usuario</string>
+    <string name="complete_all">Complete todos los campos</string>
+    <string name="mi_netflix">Mi Netflix</string>
+    <string name="mi_dispositivo">Mi Dispositivo</string>
+    <string name="version_actual">Version Actual</string>
+    <string name="mis_descargas">Mis Descargas</string>
+    <string name="nombre_de_la_pelicula">Nombre de la pelicula</string>
+    <string name="nombre_de_la_serie">Nombre de la serie</string>
+</resources>

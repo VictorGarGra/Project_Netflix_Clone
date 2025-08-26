@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "210658374946",
+    "firebase_url": "https://netflixapp-82550-default-rtdb.firebaseio.com",
+    "project_id": "netflixapp-82550",
+    "storage_bucket": "netflixapp-82550.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210658374946:android:896513da8684e152e4a17b",
+        "android_client_info": {
+          "package_name": "com.example.netflix_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4r_Y7WOHnt-67FcU1s72ne_UHnoMnnXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
